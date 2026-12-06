@@ -13,7 +13,7 @@ My third chart is a scatter plot comparing the mean area and concavity of tumors
 As mentioned in Step 2, the outcome variable of this dataset was not encoded numerically. To address this, within the diagnosis variable I replaced "B" (for benign) with "0" and "M" (for malignant) with "1". This makes it appropriate for a ML algorithm.
 Then I separated my variables (X) and my outcome (Y). Looking at the variables, they were all on different scales. Some ranged from zero to one, while others reach the hundreds or thousands. To make this more accessible for a ML algorithm, I normalized all variables. 
 # Step 5: Building and Evaluating ML Predictive Models
-In this project, I used Decision Tree and Naive Bayes to train two predictive models. To promote more accurate results, I used K-fold cross validation with a k of 10. For Decision Tree, the average accuracy, precision, and recall across all 10 folds on the test dataset were 0.94, 0.95, and 0.89, respectively. The accuracy, precision, and recall of the Naive Bayes model were 0.93, 0.91, and 0.90.
+In this project, I used Decision Tree and Naive Bayes to train two predictive models. To promote more accurate results, I used K-fold cross validation with a k of 10. For Naive Bayes, the average accuracy, precision, and recall across all 10 folds on the test dataset were 0.94, 0.95, and 0.89, respectively. The accuracy, precision, and recall of the Decision Tree model were 0.93, 0.91, and 0.90.
 # Step 6: Comparison the Decision Tree and Naive Bayes Models
 .....
 # Step 7: Conclusion:
